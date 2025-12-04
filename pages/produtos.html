@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PetVille — Produtos</title>
+
+<!-- FOUNDATION -->
+ <link rel="stylesheet" href="./../css/style.css">
+<link rel="stylesheet" href="./../css/foundation.css">
+</head>
+
+<body>
+
+<!-- Aviso -->
+<div class="grid-container full announce text-center">
+  Frete grátis para pedidos acima de R$200! 🐾 Aproveite!
+</div>
+
+<!-- Cabeçalho -->
+<header class="site-header grid-container full">
+  <div class="grid-x grid-padding-x align-middle">
+
+    <!-- Logo -->
+    <div class="cell shrink">
+      <a href="./../index.html" class="brand">
+        <img src="./../img/logo12345.png" alt="PetVille Logo" class="logo">
+      </a>
+    </div>
+
+    <!-- Barra de busca -->
+    <div class="cell auto">
+      <input type="search" placeholder="Busque produtos para seu pet..." class="input-group-field">
+    </div>
+
+    <!-- Ícones -->
+    <div class="cell shrink grid-x align-middle icons-wrapper">
+
+      <!-- Favoritos -->
+      <div class="cell shrink icon-fav position-relative">
+        <span class="icon">♡</span>
+        <span class="badge">12</span>
+      </div>
+
+      <!-- Login -->
+      <div class="cell shrink icon-login position-relative">
+        <a href="pages/login.html" class="icon">👤 Login</a>
+      </div>
+
+      <!-- Carrinho -->
+      <div class="cell shrink icon-cart position-relative">
+        <a href="pages/cart.html" class="icon">🛒
+          <span class="badge">2</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Menu principal -->
+  <nav class="primary-nav grid-x">
+    <ul class="menu cell small-12">
+      <li><a href="produtos.html">Produtos</a></li>
+      <li><a href="produtos.html">Rações</a></li>
+      <li><a href="produtos.html">Higiene & Limpeza</a></li>
+      <li><a href="produtos.html">Saúde & Medicina</a></li>
+      <li><a href="produtos.html">Alimentação</a></li>
+      <li><a href="produtos.html">Roupas Pet</a></li>
+      <li><a href="#">Blog PetVille</a></li>
+      <li><a href="#">Curiosidades</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="subcategories-section grid-container">
+    <h2 class="subcategories-title">Categorias PET</h2>
+    <div class="grid-x grid-margin-x small-up-2 medium-up-3 large-up-6 subcategories-list">
+        <!-- Subcategoria 1 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/cama.png" alt="Subcategoria 1" class="subcategory-img">
+                <p class="subcategory-name">Camas</p>
+            </a>
+        </div>
+
+        <!-- Subcategoria 2 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/coleira.jpeg" alt="Subcategoria 2" class="subcategory-img">
+                <p class="subcategory-name">Coleiras</p>
+            </a>
+        </div>
+
+        <!-- Subcategoria 3 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/potinho.png" alt="Subcategoria 3" class="subcategory-img">
+                <p class="subcategory-name">Comedouros</p>
+            </a>
+        </div>
+
+        <!-- Subcategoria 4 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/ração.jpeg" alt="Subcategoria 4" class="subcategory-img">
+                <p class="subcategory-name">Rações</p>
+            </a>
+        </div>
+
+        <!-- Subcategoria 5 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/roupa.png" alt="Subcategoria 5" class="subcategory-img">
+                <p class="subcategory-name">Roupas Pet</p>
+            </a>
+        </div>
+
+        <!-- Subcategoria 6 -->
+        <div class="cell subcategory-item text-center">
+            <a href="subcategory.html">
+                <img src="../img/brinquedo.png" alt="Subcategoria 6" class="subcategory-img">
+                <p class="subcategory-name">Brinquedos</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="filter-section grid-container">
+  <div class="grid-x grid-padding-x align-middle filter-bar">
+
+    <!-- Label -->
+    <div class="cell shrink">
+      <span class="filter-label">Ordenar por:</span>
+    </div>
+
+    <!-- Botões de filtros com dropdown -->
+    <div class="cell auto grid-x small-up-1 medium-up-3 large-up-6 grid-margin-x filter-buttons">
+
+      <!-- Novidades -->
+      <div class="cell shrink">
+        <button class="button" data-toggle="novidades-dropdown">Novidades</button>
+        <div class="dropdown-pane" id="novidades-dropdown" data-dropdown data-hover="true" data-hover-pane="true">
+          <ul>
+            <li><a href="#">Últimos lançamentos</a></li>
+            <li><a href="#">Mais recentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mais Vendidos -->
+      <div class="cell shrink">
+        <button class="button" data-toggle="maisvendidos-dropdown">Mais Vendidos</button>
+        <div class="dropdown-pane" id="maisvendidos-dropdown" data-dropdown data-hover="true" data-hover-pane="true">
+          <ul>
+            <li><a href="#">Top 10</a></li>
+            <li><a href="#">Top 20</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Cor -->
+      <div class="cell shrink">
+        <button class="button" data-toggle="cor-dropdown">Cor</button>
+        <div class="dropdown-pane" id="cor-dropdown" data-dropdown data-hover="true" data-hover-pane="true">
+          <ul>
+            <li><a href="#">Preto</a></li>
+            <li><a href="#">Branco</a></li>
+            <li><a href="#">Colorido</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tamanho -->
+      <div class="cell shrink">
+        <button class="button" data-toggle="tamanho-dropdown">Tamanho</button>
+        <div class="dropdown-pane" id="tamanho-dropdown" data-dropdown data-hover="true" data-hover-pane="true">
+          <ul>
+            <li><a href="#">Pequeno</a></li>
+            <li><a href="#">Médio</a></li>
+            <li><a href="#">Grande</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Grade de produtos -->
+<section class="product-grid grid-x grid-margin-x grid-margin-y">
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img1"></div>
+    <div class="pname">Cama</div>
+    <div class="pmeta">Cama PetVille</div>
+    <div class="price">R$95</div>
+  </a>
+
+  <a href="./subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img2"></div>
+    <div class="pname">Comedouro</div>
+    <div class="pmeta">Comedouro PetVille</div>
+    <div class="price">R$120</div>
+  </a>
+
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img3"></div>
+    <div class="pname">Coleira</div>
+    <div class="pmeta">Coleira PetVille</div>
+    <div class="price">R$150</div>
+  </a>
+
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img4"></div>
+    <div class="pname">Ração</div>
+    <div class="pmeta">Ração PetVille</div>
+    <div class="price">R$89</div>
+  </a>
+</section>
+
+<!-- Grade de produtos -->
+<section class="product-grid grid-x grid-margin-x grid-margin-y">
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img1"></div>
+    <div class="pname">Cama</div>
+    <div class="pmeta">Cama PetVille</div>
+    <div class="price">R$95</div>
+  </a>
+
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img2"></div>
+    <div class="pname">Comedouro</div>
+    <div class="pmeta">Comedouro PetVille</div>
+    <div class="price">R$120</div>
+  </a>
+
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img3"></div>
+    <div class="pname">Coleira</div>
+    <div class="pmeta">Coleira PetVille</div>
+    <div class="price">R$150</div>
+  </a>
+
+  <a href="subcategory.html" class="product card cell small-6 medium-3">
+    <span class="tag new">NOVO</span>
+    <div class="pimg img4"></div>
+    <div class="pname">Ração</div>
+    <div class="pmeta">Ração PetVille</div>
+    <div class="price">R$89</div>
+  </a>
+</section>
+
+ 
+
+
+  
+  
+
+  <!-- Newsletter -->
+<section class="grid-container newsletter-section">
+  <div class="grid-x grid-padding-x align-middle align-center">
+    
+    <!-- Texto -->
+    <div class="cell small-12 medium-7">
+      <strong>Assine nossa newsletter e receba ofertas especiais e novidades PetVille!</strong>
+      <p>Ganhe 5% de desconto na primeira compra!</p>
+    </div>
+    
+    <!-- Input e botão -->
+    <div class="cell small-12 medium-5 grid-x grid-padding-x align-middle">
+      <div class="cell auto">
+        <input type="email" placeholder="Digite seu e-mail" class="newsletter-input">
+      </div>
+      <div class="cell shrink">
+        <button class="button newsletter-button">Assinar</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Avaliações -->
+  <section class="grid-container full reviews">
+    <div class="grid-x grid-margin-x grid-margin-y align-top">
+      <div class="cell small-12 medium-3">
+        <div class="callout text-center">
+          <h4>Nossas avaliações</h4>
+          <p>★★★★★</p>
+          <p>Baseado em <a href="#">2303 avaliações</a></p>
+        </div>
+      </div>
+      <div class="cell small-12 medium-3">
+        <div class="callout">
+          <p>★★★★★</p>
+          <h5>Ótimo preço e qualidade</h5>
+          <p>Fiquei surpreso com os valores e a qualidade dos produtos. Ótimo custo-benefício e entrega super rápida. Meu pet adorou!</p>
+          <span>Gustavo B., 3 dias atrás</span>
+        </div>
+      </div>
+      <div class="cell small-12 medium-3">
+        <div class="callout">
+          <p>★★★★★</p>
+          <h5>Qualidade impecável!</h5>
+          <p>Os itens têm ótima qualidade e o atendimento foi excelente. Gostei especialmente da variedade de produtos para gatos. Super recomendo!</p>
+          <span>Lívia C., 6 dias atrás</span>
+        </div>
+      </div>
+      <div class="cell small-12 medium-3">
+        <div class="callout">
+          <p>★★★★★</p>
+          <h5>Meu pet agradece</h5>
+          <p>Achei preços ótimos e opções diferentes das que vejo em outros petshops. A entrega foi rápida e o suporte super atencioso. Site nota 10!</p>
+          <span>André A., 2 dias atrás</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-dark">
+    <div class="grid-container">
+      <div class="grid-x grid-padding-x">
+
+        <!-- Coluna 1 -->
+        <div class="cell small-12 medium-6 large-4">
+          <h4 class="text-accent">PetVille <span>🐾</span></h4>
+          <p>Oferecemos os melhores produtos e serviços com todo o carinho que seu amigo merece.</p>
+          <a class="button warning radius" href="#">Entre em contato conosco</a>
+          <div class="social-links grid-x">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Colunas 2,3,4 -->
+        <div class="cell small-6 medium-3 large-2">
+          <h5>Atendimento</h5>
+          <ul class="menu vertical">
+            <li><a href="#">Trocas & Garantia</a></li>
+            <li><a href="#">Pagamentos</a></li>
+            <li><a href="#">Envio</a></li>
+            <li><a href="#">Termos de Serviço</a></li>
+            <li><a href="#">Privacidade</a></li>
+          </ul>
+        </div>
+        <div class="cell small-6 medium-3 large-2">
+          <h5>PetVille</h5>
+          <ul class="menu vertical">
+            <li><a href="#">Sobre Nós</a></li>
+            <li><a href="#">Marcas</a></li>
+            <li><a href="#">Afiliados</a></li>
+            <li><a href="#">Investidores</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+        <div class="cell small-6 medium-3 large-2">
+          <h5>Gift Card</h5>
+          <ul class="menu vertical">
+            <li><a href="#">Comprar</a></li>
+            <li><a href="#">Resgatar</a></li>
+            <li><a href="#">Ajuda</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="cell large-2 show-for-large">
+          <h5>Avaliações</h5>
+          <div class="callout secondary padding-1">
+            <p>“Ótimos produtos e entrega rápida!”</p>
+            <cite>— Laura S., 6 dias atrás</cite>
+          </div>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <div class="grid-x align-middle">
+        <div class="cell small-12 medium-auto">
+          © PetVille — Brasil <span class="text-accent">🐾</span>
+        </div>
+        <div class="cell small-12 medium-shrink grid-x">
+          <span>📍 Brasil</span>
+          <span>🌐 Português (PT-BR)</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
